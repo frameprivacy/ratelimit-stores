@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Atomic fixed-window rate limiting and single-holder leases on Postgres, Upstash Redis or memory. Drop-in for Better Auth's customStorage.",
   "license": "MIT",
-  "author": "Frame <frameprivacy@proton.me>",
+  "author": "Frame Labs Inc. <frameprivacy@proton.me>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/frameprivacy/ratelimit-stores.git"
