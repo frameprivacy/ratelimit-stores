@@ -184,4 +184,4 @@ RATELIMIT_TEST_PG_URL=postgres://postgres:postgres@localhost:5432/ratelimit_test
 
 ## License
 
-[MIT](LICENSE) © 2026 Frame
+[MIT](LICENSE) © 2026 Frame Labs Inc.
